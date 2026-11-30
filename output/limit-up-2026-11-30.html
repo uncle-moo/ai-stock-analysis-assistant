@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","WenQuanYi Micro Hei","Noto Sans SC",sans-serif;
+  background:#f0f2f5;padding:24px;width:1400px;color:#333;line-height:1.6
+}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+
+/* Header */
+.hd{
+  background:linear-gradient(135deg,#1a3c4a,#225a6b 50%,#1b5e5c);
+  color:#fff;padding:22px 28px;display:flex;justify-content:space-between;align-items:center
+}
+.hd-l .date{font-size:13px;opacity:.75}
+.hd-l h1{font-size:24px;font-weight:700;letter-spacing:2px;margin-top:2px}
+.hd-r{
+  text-align:center;background:rgba(255,255,255,.1);padding:12px 22px;
+  border-radius:10px;border:1px solid rgba(255,255,255,.15)
+}
+.hd-r .num{font-size:36px;font-weight:800;line-height:1}
+.hd-r .unit{font-size:12px;opacity:.7;margin-top:2px}
+
+/* Content */
+.ct{padding:12px 16px 10px}
+
+/* ===== Unified Table ===== */
+.ct table{width:100%;border-collapse:collapse;table-layout:fixed}
+
+/* thead */
+.ct thead th{
+  padding:6px 4px;font-size:12px;font-weight:700;text-align:center;
+  white-space:nowrap;border-radius:3px 3px 0 0;
+  border-right:1px solid rgba(0,0,0,.06)
+}
+.ct thead th:last-child{border-right:none}
+
+/* tbody */
+.ct tbody td{
+  padding:4px 5px;font-size:13px;
+  border-bottom:1px solid #f0f0f0;
+  border-right:1px solid #eee;vertical-align:top
+}
+.ct tbody td:last-child{border-right:none}
+
+/* Sub-sector group */
+.sg{display:block;margin:2px 0;line-height:1.7}
+.sg-tag{
+  display:inline-block;font-size:10px;color:#888;background:#f5f5f5;
+  padding:0 4px;border-radius:2px;margin-right:4px;vertical-align:middle
+}
+
+/* Board label cell */
+.bl-cell{
+  width:64px;text-align:center;vertical-align:middle !important;
+  padding:6px 4px !important;border-left:4px solid;
+  background:#fafbfc;font-weight:400
+}
+.bl-cell .bn{display:block;font-size:14px;font-weight:700;letter-spacing:1px}
+.bl-cell .bc{display:block;font-size:20px;font-weight:800;color:#333;margin-top:2px}
+
+/* Board row separator */
+.br-first td{border-top:2px solid #e0e0e0}
+.br-first .bl-cell{border-top:2px solid #e0e0e0}
+
+/* Stock name */
+.sn{
+  display:inline-block;padding:2px 4px;border-radius:3px;
+  color:#222;white-space:nowrap;font-size:13px
+}
+.sn.hot{font-weight:700}
+.sn.oz{color:#c62828}
+.sn.p20{color:#1565c0}
+.sn.p30{color:#6a1b9a}
+.sn.hot.oz{font-weight:700;color:#c62828}
+.sn.hot.p20{font-weight:700;color:#1565c0}
+.sn.hot.p30{font-weight:700;color:#6a1b9a}
+
+/* Summary */
+.sm{
+  text-align:center;padding:14px 0 4px;
+  border-top:2px solid #e0e0e0;margin-top:16px;font-size:15px;color:#666
+}
+.sm b{color:#c62828;font-size:24px;margin:0 6px}
+
+/* Footer */
+.ft{
+  background:#fafafa;padding:12px 28px;font-size:12px;color:#aaa;
+  border-top:1px solid #eee;display:flex;justify-content:space-between;align-items:center
+}
+.ft .lg{display:flex;gap:14px;flex-wrap:wrap}
+.ft .lg span{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#999}
+.ld{display:inline-block;width:8px;height:8px;border-radius:50%}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="hd">
+  <div class="hd-l">
+    <div class="date">2026/11/30 周一</div>
+    <h1>涨停热点分布</h1>
+  </div>
+  <div class="hd-r">
+    <div class="num">226</div>
+    <div class="unit">涨停数</div>
+  </div>
+</div>
+
+<div class="ct">
+  <table>
+    <thead><tr><th class="bl-cell"></th><th style="background:#e3f2fd;color:#1565c0">电子科技</th><th style="background:#ffebee;color:#c62828">高端制造</th><th style="background:#e8f5e9;color:#2e7d32">电力新能源</th><th style="background:#f3e5f5;color:#6a1b9a">材料资源</th><th style="background:#fff3e0;color:#e65100">医药</th><th style="background:#e0f7fa;color:#00838f">消费</th><th style="background:#fce4ec;color:#ad1457">地产基建</th><th style="background:#eceff1;color:#666">其它</th></tr></thead>
+    <tbody><tr class="br-first">
+      <th class="bl-cell" style="border-left-color:#ef6c00">
+        <span class="bn" style="color:#ef6c00">五连板</span>
+        <span class="bc">2</span>
+      </th>
+      <td></td><td></td><td></td><td></td><td><span class="sg"><span class="sg-tag">化学制药</span><span class="sn" title="002872">天圣制药</span></span></td><td></td><td><span class="sg"><span class="sg-tag">装修装饰</span><span class="sn oz" title="603030">全筑股份</span></span></td><td></td>
+    </tr><tr class="br-first">
+      <th class="bl-cell" style="border-left-color:#ef6c00">
+        <span class="bn" style="color:#ef6c00">四连板</span>
+        <span class="bc">1</span>
+      </th>
+      <td><span class="sg"><span class="sg-tag">计算机设</span><span class="sn oz" title="002197">证通电子</span></span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+    </tr><tr class="br-first">
+      <th class="bl-cell" style="border-left-color:#f9a825">
+        <span class="bn" style="color:#f9a825">三连板</span>
+        <span class="bc">10</span>
+      </th>
+      <td><span class="sg"><span class="sg-tag">IT服务Ⅱ</span><span class="sn oz" title="000158">常山北明</span></span><span class="sg"><span class="sg-tag">软件开发</span><span class="sn oz" title="002261">拓维信息</span></span><span class="sg"><span class="sg-tag">半导体</span><span class="sn oz" title="600520">三佳科技</span></span><span class="sg"><span class="sg-tag">元件</span><span class="sn" title="603386">骏亚科技</span></span></td><td></td><td><span class="sg"><span class="sg-tag">电网设备</span><span class="sn" title="002298">中电鑫龙</span></span></td><td><span class="sg"><span class="sg-tag">化学制品</span><span class="sn" title="603051">鹿山新材</span></span></td><td></td><td></td><td><span class="sg"><span class="sg-tag">装修装饰</span><span class="sn" title="002081">金 螳 螂</span></span></td><td><span class="sg"><span class="sg-tag">通信服务</span><span class="sn oz" title="000889">中嘉博创</span></span><span class="sg"><span class="sg-tag">专业服务</span><span class="sn oz" title="603373">安邦护卫</span></span><span class="sg"><span class="sg-tag">包装印刷</span><span class="sn" title="002565">顺灏股份</span></span></td>
+    </tr><tr class="br-first">
+      <th class="bl-cell" style="border-left-color:#2e7d32">
+        <span class="bn" style="color:#2e7d32">二连板</span>
+        <span class="bc">133</span>
+      </th>
+      <td><span class="sg"><span class="sg-tag">半导体</span><span class="sn" title="603061">金海通</span><span class="sn" title="002119">康强电子</span><span class="sn p20" title="688535">华海诚科</span><span class="sn" title="002409">雅克科技</span><span class="sn" title="600641">先导基电</span><span class="sn hot" title="603893">瑞芯微</span><span class="sn hot" title="600584">长电科技</span><span class="sn" title="605358">立昂微</span><span class="sn hot" title="001309">德明利</span><span class="sn hot" title="002371">北方华创</span><span class="sn hot" title="603986">兆易创新</span><span class="sn hot" title="002156">通富微电</span><span class="sn hot p20" title="688820">盛合晶微</span></span><span class="sg"><span class="sg-tag">IT服务Ⅱ</span><span class="sn oz" title="002642">荣联科技</span><span class="sn oz" title="600410">华胜天成</span><span class="sn" title="600589">大位科技</span><span class="sn oz" title="000409">云鼎科技</span><span class="sn" title="000034">神州数码</span><span class="sn" title="301316">慧博云通</span><span class="sn" title="002368">太极股份</span><span class="sn" title="920092">汉鑫科技</span><span class="sn" title="600797">浙大网新</span><span class="sn" title="603636">南威软件</span><span class="sn hot p20" title="300339">润和软件</span></span><span class="sg"><span class="sg-tag">通信设备</span><span class="sn" title="002897">意华股份</span><span class="sn" title="603421">鼎信通讯</span><span class="sn" title="002281">光迅科技</span><span class="sn" title="603236">移远通信</span><span class="sn" title="601869">长飞光纤</span><span class="sn" title="003031">中瓷电子</span><span class="sn hot" title="600487">亨通光电</span><span class="sn" title="600105">永鼎股份</span><span class="sn" title="600498">烽火通信</span></span><span class="sg"><span class="sg-tag">元件</span><span class="sn" title="603186">华正新材</span><span class="sn" title="002436">兴森科技</span><span class="sn" title="002484">江海股份</span><span class="sn hot" title="002916">深南电路</span><span class="sn hot" title="002384">东山精密</span><span class="sn hot" title="600183">生益科技</span></span><span class="sg"><span class="sg-tag">计算机设</span><span class="sn" title="603496">恒为科技</span><span class="sn" title="001339">智微智能</span><span class="sn" title="002990">盛视科技</span><span class="sn" title="301391">卡莱特</span><span class="sn" title="605118">力鼎光电</span></span><span class="sg"><span class="sg-tag">消费电子</span><span class="sn p20" title="300843">胜蓝股份</span><span class="sn" title="603629">利通电子</span><span class="sn" title="002947">恒铭达</span><span class="sn" title="603626">科森科技</span><span class="sn" title="603052">可川科技</span></span><span class="sg"><span class="sg-tag">软件开发</span><span class="sn oz" title="300047">天源迪科</span><span class="sn p20" title="300925">法本信息</span><span class="sn p20" title="300663">科蓝软件</span><span class="sn" title="603990">麦迪科技</span></span><span class="sg"><span class="sg-tag">光学光电</span><span class="sn" title="002222">福晶科技</span><span class="sn" title="603297">永新光学</span><span class="sn p20" title="688195">腾景科技</span><span class="sn" title="603773">沃格光电</span></span><span class="sg"><span class="sg-tag">军工电子</span><span class="sn p20" title="688636">智明达</span><span class="sn" title="002338">奥普光电</span><span class="sn" title="002025">航天电器</span><span class="sn hot p20" title="688629">华丰科技</span></span><span class="sg"><span class="sg-tag">其他电子</span><span class="sn" title="000062">深圳华强</span><span class="sn" title="600353">旭光电子</span></span><span class="sg"><span class="sg-tag">照明设备</span><span class="sn" title="002723">小崧股份</span><span class="sn" title="603303">得邦照明</span></span><span class="sg"><span class="sg-tag">电子化学</span><span class="sn" title="600330">天通股份</span></span></td><td><span class="sg"><span class="sg-tag">通用设备</span><span class="sn" title="002272">川润股份</span><span class="sn p20" title="688827">钶锐锶</span><span class="sn p20" title="300567">精测电子</span><span class="sn" title="603090">宏盛股份</span><span class="sn" title="001306">夏厦精密</span><span class="sn" title="603667">五洲新春</span><span class="sn" title="002164">宁波东力</span><span class="sn" title="002046">国机精工</span><span class="sn" title="600114">东睦股份</span><span class="sn" title="603757">大元泵业</span><span class="sn p20" title="688627">精智达</span></span><span class="sg"><span class="sg-tag">汽车零部</span><span class="sn" title="603306">华懋科技</span><span class="sn" title="002708">光洋股份</span><span class="sn" title="603009">北特科技</span><span class="sn" title="002536">飞龙股份</span><span class="sn" title="603040">新坐标</span><span class="sn" title="000700">模塑科技</span><span class="sn" title="603119">浙江荣泰</span><span class="sn" title="002048">宁波华翔</span><span class="sn" title="603950">长源东谷</span></span><span class="sg"><span class="sg-tag">自动化设</span><span class="sn" title="002957">科瑞技术</span><span class="sn" title="002975">博杰股份</span><span class="sn" title="002008">大族激光</span><span class="sn hot" title="000988">华工科技</span><span class="sn" title="002979">雷赛智能</span><span class="sn" title="603283">赛腾股份</span><span class="sn p20" title="300461">田中精机</span></span><span class="sg"><span class="sg-tag">专用设备</span><span class="sn" title="603956">威派格</span><span class="sn" title="002779">中坚科技</span><span class="sn" title="603337">杰克科技</span><span class="sn" title="002837">英维克</span></span><span class="sg"><span class="sg-tag">电机Ⅱ</span><span class="sn" title="003021">兆威机电</span></span></td><td><span class="sg"><span class="sg-tag">电网设备</span><span class="sn" title="001393">维通利</span></span></td><td><span class="sg"><span class="sg-tag">化学制品</span><span class="sn" title="603739">蔚蓝生物</span><span class="sn" title="002971">和远气体</span><span class="sn" title="603683">晶华新材</span></span><span class="sg"><span class="sg-tag">金属新材</span><span class="sn" title="605376">博迁新材</span><span class="sn" title="603124">江南新材</span></span><span class="sg"><span class="sg-tag">化学原料</span><span class="sn" title="000510">新金路</span><span class="sn" title="603663">三祥新材</span></span><span class="sg"><span class="sg-tag">塑料</span><span class="sn" title="601208">东材科技</span></span><span class="sg"><span class="sg-tag">玻璃玻纤</span><span class="sn" title="603256">宏和科技</span></span><span class="sg"><span class="sg-tag">小金属</span><span class="sn" title="000962">东方钽业</span></span></td><td><span class="sg"><span class="sg-tag">化学制药</span><span class="sn" title="000766">通化金马</span></span></td><td><span class="sg"><span class="sg-tag">一般零售</span><span class="sn oz" title="002344">海宁皮城</span></span><span class="sg"><span class="sg-tag">服装家纺</span><span class="sn oz" title="603608">天创股份</span></span><span class="sg"><span class="sg-tag">饰品</span><span class="sn" title="000026">飞亚达</span></span><span class="sg"><span class="sg-tag">调味发酵</span><span class="sn" title="600186">莲花控股</span></span><span class="sg"><span class="sg-tag">家居用品</span><span class="sn" title="002631">德尔未来</span></span></td><td><span class="sg"><span class="sg-tag">房地产开</span><span class="sn" title="600246">万通发展</span></span></td><td><span class="sg"><span class="sg-tag">专业工程</span><span class="sn" title="605178">时空科技</span><span class="sn" title="603163">圣晖集成</span><span class="sn" title="603929">亚翔集成</span></span><span class="sg"><span class="sg-tag">通信服务</span><span class="sn oz" title="603220">中贝通信</span><span class="sn" title="002929">润建股份</span></span><span class="sg"><span class="sg-tag">家电零部</span><span class="sn" title="600619">海立股份</span><span class="sn" title="002290">禾盛新材</span></span><span class="sg"><span class="sg-tag">物流</span><span class="sn oz" title="002930">宏川智慧</span></span><span class="sg"><span class="sg-tag">燃气Ⅱ</span><span class="sn oz" title="603080">新疆火炬</span></span><span class="sg"><span class="sg-tag">出版</span><span class="sn" title="600825">新华传媒</span></span><span class="sg"><span class="sg-tag">广告营销</span><span class="sn" title="605168">三人行</span></span><span class="sg"><span class="sg-tag">摩托车及</span><span class="sn" title="003033">征和工业</span></span><span class="sg"><span class="sg-tag">基础建设</span><span class="sn" title="603955">灵动股份</span></span><span class="sg"><span class="sg-tag">小家电</span><span class="sn" title="002403">爱仕达</span></span><span class="sg"><span class="sg-tag">黑色家电</span><span class="sn" title="600839">四川长虹</span></span><span class="sg"><span class="sg-tag">装修建材</span><span class="sn" title="002785">万里石</span></span><span class="sg"><span class="sg-tag">轨交设备</span><span class="sn p20" title="688485">九州一轨</span></span></td>
+    </tr><tr class="br-first">
+      <th class="bl-cell" style="border-left-color:#546e7a">
+        <span class="bn" style="color:#546e7a">首板</span>
+        <span class="bc">80</span>
+      </th>
+      <td><span class="sg"><span class="sg-tag">软件开发</span><span class="sn" title="603232">格尔软件</span><span class="sn" title="003029">吉大正元</span><span class="sn p20" title="300556">丝路视觉</span></span><span class="sg"><span class="sg-tag">计算机设</span><span class="sn p20" title="688489">三未信安</span><span class="sn" title="002268">电科网安</span><span class="sn" title="603516">淳中科技</span></span><span class="sg"><span class="sg-tag">通信设备</span><span class="sn" title="002902">铭普光磁</span><span class="sn" title="002792">通宇通讯</span></span><span class="sg"><span class="sg-tag">消费电子</span><span class="sn p20" title="300115">长盈精密</span></span><span class="sg"><span class="sg-tag">电子化学</span><span class="sn" title="603435">嘉德利</span></span></td><td><span class="sg"><span class="sg-tag">汽车零部</span><span class="sn" title="605018">长华集团</span><span class="sn p20" title="300695">兆丰股份</span><span class="sn" title="605133">嵘泰股份</span><span class="sn" title="603286">日盈电子</span><span class="sn p20" title="300652">雷迪克</span><span class="sn" title="000559">万向钱潮</span><span class="sn" title="603007">顺景科技</span><span class="sn" title="920220">朗信电气</span><span class="sn" title="603179">新泉股份</span><span class="sn" title="600699">均胜电子</span><span class="sn" title="603809">豪能股份</span><span class="sn" title="301550">斯菱智驱</span></span><span class="sg"><span class="sg-tag">通用设备</span><span class="sn" title="002445">中南文化</span><span class="sn" title="002248">华东数控</span><span class="sn p20" title="300946">恒而达</span><span class="sn" title="000410">沈阳机床</span><span class="sn" title="920870">恒进感应</span><span class="sn" title="000837">秦川机床</span><span class="sn" title="002931">锋龙股份</span><span class="sn p20" title="300984">金沃股份</span><span class="sn" title="002026">山东威达</span><span class="sn p20" title="300720">海川智能</span><span class="sn" title="002849">威星智能</span></span><span class="sg"><span class="sg-tag">专用设备</span><span class="sn" title="600560">金自天正</span><span class="sn" title="600545">卓郎智能</span><span class="sn" title="002535">林州重机</span><span class="sn" title="920025">凯达重工</span><span class="sn p20" title="688071">华依科技</span><span class="sn" title="002774">快意电梯</span></span><span class="sg"><span class="sg-tag">自动化设</span><span class="sn p20" title="300607">拓斯达</span><span class="sn" title="605288">凯迪股份</span><span class="sn" title="002747">埃斯顿</span><span class="sn" title="920593">鼎智科技</span></span><span class="sg"><span class="sg-tag">电机Ⅱ</span><span class="sn" title="002892">科力尔</span><span class="sn" title="000922">佳电股份</span><span class="sn" title="603728">鸣志电器</span></span></td><td><span class="sg"><span class="sg-tag">电力</span><span class="sn" title="603105">芯能科技</span><span class="sn" title="601908">京运通</span></span><span class="sg"><span class="sg-tag">电网设备</span><span class="sn" title="600525">长园集团</span><span class="sn" title="002857">三晖电气</span></span><span class="sg"><span class="sg-tag">光伏设备</span><span class="sn" title="002150">正泰电源</span></span></td><td><span class="sg"><span class="sg-tag">化学制品</span><span class="sn" title="002037">保利联合</span><span class="sn p20" title="688179">阿拉丁</span><span class="sn" title="600165">宁科生物</span></span><span class="sg"><span class="sg-tag">农化制品</span><span class="sn" title="002734">利民股份</span><span class="sn" title="000731">四川美丰</span></span><span class="sg"><span class="sg-tag">塑料</span><span class="sn p20" title="688203">海正生材</span></span><span class="sg"><span class="sg-tag">橡胶</span><span class="sn" title="001325">元创股份</span></span><span class="sg"><span class="sg-tag">化学原料</span><span class="sn" title="600367">红星发展</span></span></td><td><span class="sg"><span class="sg-tag">中药Ⅱ</span><span class="sn" title="600222">太龙药业</span></span><span class="sg"><span class="sg-tag">医疗器械</span><span class="sn" title="603880">南卫股份</span></span></td><td><span class="sg"><span class="sg-tag">食品加工</span><span class="sn oz" title="600381">青海春天</span></span><span class="sg"><span class="sg-tag">服装家纺</span><span class="sn p20" title="300901">中胤科技</span></span><span class="sg"><span class="sg-tag">家居用品</span><span class="sn" title="603226">菲林格尔</span></span></td><td><span class="sg"><span class="sg-tag">装修装饰</span><span class="sn" title="605287">德才股份</span></span></td><td><span class="sg"><span class="sg-tag">影视院线</span><span class="sn" title="601595">上海电影</span><span class="sn" title="002905">金逸影视</span></span><span class="sg"><span class="sg-tag">轨交设备</span><span class="sn" title="603500">祥和实业</span></span><span class="sg"><span class="sg-tag">休闲食品</span><span class="sn" title="000716">黑芝麻</span></span><span class="sg"><span class="sg-tag">环境治理</span><span class="sn" title="603686">福龙马</span></span><span class="sg"><span class="sg-tag">游戏Ⅱ</span><span class="sn" title="600715">文投控股</span></span><span class="sg"><span class="sg-tag">教育</span><span class="sn p20" title="300688">创业黑马</span></span><span class="sg"><span class="sg-tag">数字媒体</span><span class="sn" title="301313">凡拓数创</span></span><span class="sg"><span class="sg-tag">小家电</span><span class="sn hot" title="002242">九阳股份</span></span><span class="sg"><span class="sg-tag">工程机械</span><span class="sn" title="001239">永达股份</span></span><span class="sg"><span class="sg-tag">贸易Ⅱ</span><span class="sn" title="000151">中成股份</span></span><span class="sg"><span class="sg-tag">广告营销</span><span class="sn" title="000676">智度股份</span></span><span class="sg"><span class="sg-tag">种植业</span><span class="sn" title="600371">万向德农</span></span><span class="sg"><span class="sg-tag">渔业</span><span class="sn" title="600467">好当家</span></span><span class="sg"><span class="sg-tag">物流</span><span class="sn p20" title="300873">海晨股份</span></span></td>
+    </tr></tbody>
+  </table>
+<div class="ft">
+  <div class="lg">
+    <span><b>加粗</b> 权重票/成交&gt;40亿</span>
+    <span style="color:#c62828"><b>红字</b> 一字板</span>
+    <span style="color:#1565c0"><b>蓝字</b> 20%涨幅(创业板/科创板)</span>
+    <span style="color:#6a1b9a"><b>紫字</b> 30%涨幅(北交所)</span>
+  </div>
+</div>
+</div>
+</body>
+</html>
